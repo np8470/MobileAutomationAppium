@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-16T12:12:17 IST" name="Default suite" finished-at="2025-09-16T12:12:38 IST" duration-ms="20205">
+    <groups>
+    </groups>
+    <test started-at="2025-09-16T12:12:17 IST" name="Default test" finished-at="2025-09-16T12:12:38 IST" duration-ms="20205">
+      <class name="appium.browser.BrowserTest">
+        <test-method is-config="true" signature="startAppiumServer()[pri:0, instance:appium.browser.BrowserTest@7c6908d7]" started-at="2025-09-16T12:12:15 IST" name="startAppiumServer" finished-at="2025-09-16T12:12:17 IST" duration-ms="2200" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startAppiumServer -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:appium.browser.BrowserTest@7c6908d7]" started-at="2025-09-16T12:12:17 IST" name="setUp" finished-at="2025-09-16T12:12:28 IST" duration-ms="11163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testBrowserApp()[pri:0, instance:appium.browser.BrowserTest@7c6908d7]" started-at="2025-09-16T12:12:28 IST" name="testBrowserApp" finished-at="2025-09-16T12:12:36 IST" duration-ms="7081" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testBrowserApp -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:appium.browser.BrowserTest@7c6908d7]" started-at="2025-09-16T12:12:36 IST" name="tearDown" finished-at="2025-09-16T12:12:37 IST" duration-ms="1913" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=testBrowserApp status=SUCCESS method=BrowserTest.testBrowserApp()[pri:0, instance:appium.browser.BrowserTest@7c6908d7] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="stopAppiumServer()[pri:0, instance:appium.browser.BrowserTest@7c6908d7]" started-at="2025-09-16T12:12:38 IST" name="stopAppiumServer" finished-at="2025-09-16T12:12:38 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopAppiumServer -->
+      </class> <!-- appium.browser.BrowserTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Android Appium with ReportPortal" verbose="2" parallel="false">
+  <listeners>
+    <listener class-name="com.epam.reportportal.testng.ReportPortalTestNGListener"/>
+    <listener class-name="listeners.ScreenshotListener"/>
+  </listeners>
+  <test name="ApiDemos Tests">
+    <classes>      
+      <class name="appium.NavigationTest"/>
+      <class name="appium.ControlsTest"/>
+    </classes>
+  </test>
+</suite>
